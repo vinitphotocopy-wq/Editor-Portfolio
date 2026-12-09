@@ -1,0 +1,12 @@
+{
+  "name": "Parv Editor",
+  "short_name": "Parv",
+  "description": "Creative Video Editing Portfolio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#030509",
+  "theme_color": "#030509"
+}
+
